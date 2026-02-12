@@ -374,7 +374,59 @@ Este documento identifica **25+ oportunidades reales de financiamiento** organiz
 
 ---
 
-## 10. Fuentes y Referencias
+## 10. Links Directos para Aplicar
+
+### PRIORIDAD MAXIMA - Aplicar Ya
+
+| # | Oportunidad | Link Directo | Deadline |
+|---|------------|-------------|----------|
+| 1 | **Google Cloud for Startups** (hasta $350K) | [Aplicar aqui](https://cloud.google.com/startup) / [AI Startups](https://cloud.google.com/startup/ai) / [Portal Google for Startups](https://startup.google.com/cloud/) | Continuo |
+| 2 | **AWS Activate** (hasta $100K) | [Aplicar aqui](https://aws.amazon.com/startups/credits) / [Guia paso a paso](https://aws.amazon.com/startups/learn/applying-for-aws-activate-credits-a-step-by-step-guide) | Continuo |
+| 3 | **Wellcome - Genomics in Context** (hasta GBP 500K) | [Aplicar aqui](https://wellcome.org/research-funding/schemes/genomics-in-context-awards) | Scope check: **16 Feb 2026** / Full: **16 Mar 2026** |
+
+### PRIORIDAD ALTA - Preparar para Proximos Meses
+
+| # | Oportunidad | Link Directo | Deadline |
+|---|------------|-------------|----------|
+| 4 | **NSF FAIROS** (hasta $600K) | [Solicitud NSF 25-533](https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533/solicitation) / [Grants.gov](https://simpler.grants.gov/opportunity/065de23d-8220-4dbb-9ea2-82ae8e9fb4dc) | Verificar proximo ciclo |
+| 5 | **EU Horizon - EP PerMed** | [EU Funding & Tenders Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?callIdentifier=HORIZON-HLTH-2026-01) / [EP PerMed Calls](https://www.eppermed.eu/funding-projects/calls/) | **16 Abr 2026** |
+| 6 | **EP PerMed Twinning Call** (hasta EUR 50K) | [Twinning 2026](https://www.eppermed.eu/funding-projects/calls/twinning-call-2026/) | **26 Feb 2026** |
+| 7 | **EP PerMed JTC CARMEN2026** | [JTC 2026](https://www.eppermed.eu/funding-projects/calls/jtc2026/) | Ver portal |
+| 8 | **EP PerMed RITC** (EUR 14.8M pool) | [RITC 2026](https://www.eppermed.eu/funding-projects/calls/ritc2026/) | Ver portal |
+| 9 | **NIH R03 - Sustainable Software** (hasta $300K) | [RFA-OD-24-010](https://grants.nih.gov/grants/guide/rfa-files/RFA-OD-24-010.html) / [Grants.gov](https://simpler.grants.gov/opportunity/67d97081-2134-43c3-8257-14a67f20222c) / [FAQs](https://datascience.nih.gov/tools-and-analytics/FAQs-for-RFA-OD-24-010-and-RFA-OD-24-011) | **4 Jun 2026** / **4 Dic 2026** |
+| 10 | **NIH RSE Award R50** (hasta $300K) | [RFA-OD-24-011](https://grants.nih.gov/grants/guide/rfa-files/RFA-OD-24-011.html) / [Info NIH Data Science](https://datascience.nih.gov/news/nih-research-software-engineer-rse-award-rfa-od-24-011) | **4 Jun 2026** / **4 Dic 2026** |
+
+### PRIORIDAD ALTA - Proximos Ciclos
+
+| # | Oportunidad | Link Directo | Deadline |
+|---|------------|-------------|----------|
+| 11 | **NIH R01 Computational Genomics** (hasta $500K) | [PAR-25-228](https://grants.nih.gov/grants/guide/pa-files/PAR-25-228.html) / [NHGRI Program](https://www.genome.gov/Funded-Programs-Projects/Computational-Genomics-and-Data-Science-Program) | **5 Jun 2026** (new) |
+| 12 | **NIH R21 Computational Genomics** (hasta $275K) | [PAR-25-229](https://grants.nih.gov/grants/guide/pa-files/PAR-25-229.html) | **16 Jun 2026** (new) |
+| 13 | **CZI EOSS** ($100K-$400K) | [RFA & Info](https://chanzuckerberg.com/rfa/essential-open-source-software-for-science/) / [Proyectos financiados](https://chanzuckerberg.com/eoss/proposals/) / Contacto: sciencegrants@chanzuckerberg.com | Monitorear proximo ciclo |
+| 14 | **NSF EDGE** | [Programa EDGE](https://www.nsf.gov/funding/opportunities/edge-enabling-discovery-through-genomics) | Verificar en portal |
+| 15 | **Google Cloud for Researchers** | [Aplicar aqui](https://cloud.google.com/edu/researchers) | Continuo |
+
+### PRIORIDAD MEDIA - Monitorear
+
+| # | Oportunidad | Link Directo | Deadline |
+|---|------------|-------------|----------|
+| 16 | **Google.org AI for Science** ($20M pool) | [Info del programa](https://blog.google/outreach-initiatives/google-org/google-org-science-ai-funding/) | Seleccion en 2026 (por invitacion) |
+| 17 | **NHGRI SBIR** (hasta $2.15M) | [NHGRI Small Business](https://www.genome.gov/research-funding/Funding-Opportunities/NHGRI-Small-Business-Program) / [SBIR.gov](https://www.sbir.gov/topics) / [Monitorear reautorizacion](https://seed.nih.gov) | Pendiente reautorizacion |
+| 18 | **EU Horizon - Cluster 4 Digital** | [EU Portal - Todas las calls](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals) / [HaDEA Digital Calls](https://hadea.ec.europa.eu/news/horizon-europe-2026-digital-calls-now-published-2026-01-14_en) | Varias en 2026 |
+| 19 | **EU Horizon - Cancer Genomics 2027** | [EU Portal](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals) | 2027 |
+
+### Contactos Clave para Consultas Pre-Aplicacion
+
+| Organizacion | Contacto | Proposito |
+|-------------|---------|----------|
+| **NHGRI (R01/R21)** | Daniel Gilchrist: daniel.gilchrist@nih.gov / Ian Nova: ian.nova@nih.gov | Alineacion de propuesta con NOFO |
+| **CZI EOSS** | sciencegrants@chanzuckerberg.com | Preguntas sobre el programa |
+| **EP PerMed** | eppermed@agencerecherche.fr (Joint Call Secretariat, ANR) | Elegibilidad y calls europeas |
+| **Wellcome Trust** | Enviar scope check de 200 palabras al portal | Verificar alineacion antes de aplicar |
+
+---
+
+## 11. Fuentes y Referencias
 
 ### NIH / NHGRI
 - [NHGRI Research Funding Opportunities](https://www.genome.gov/research-funding/Funding-Opportunities/research)
